@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #4f46e5;
+  --primary-foreground: #fcf8fb;
+
+  --secondary: #38bdf8;
+  --secondary-foreground: #1c1b1d;
+
+  --accent: #10b981;
+  --accent-foreground: #1c1b1d;
+
+  --background: #fcf8fb;
+  --foreground: #1c1b1d;
+
+  --muted: #fafafa;
+  --muted-foreground: #888888;
+
+  --border: #888888;
+  --ring: #3525cd;
+
+  --destructive: #3525cd;
+
+  --card: #fafafa;
+  --card-foreground: #1c1b1d;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
